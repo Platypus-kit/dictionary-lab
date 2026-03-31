@@ -1,0 +1,12 @@
+import java.util.Dictionary;
+
+public class LatinDictionary extends FileDictionaryService{
+    public LatinDictionary(String filePath) {
+        super(filePath);
+    }
+
+    @Override
+    protected boolean isValidKey(String key) {
+        return key.matches("[a-zA-Z]{4}");
+    }
+}
